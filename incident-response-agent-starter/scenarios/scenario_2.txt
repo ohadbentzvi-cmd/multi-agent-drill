@@ -1,0 +1,64 @@
+[LAST 5 LOGS]
+2024-01-15 14:37:01 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: INSERT INTO payments
+2024-01-15 14:37:03 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: SELECT * FROM payments WHERE user_id
+2024-01-15 14:37:05 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: UPDATE payment_status SET status='pending'
+2024-01-15 14:37:07 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - retry 3/3 failed
+2024-01-15 14:37:09 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - circuit breaker OPEN
+
+[FULL LOG HISTORY]
+2024-01-15 14:00:01 INFO  payment-service: POST /payments/process - 200 OK - 78ms
+2024-01-15 14:00:05 INFO  payment-service: GET /payments/history - 200 OK - 52ms
+2024-01-15 14:00:09 INFO  auth-service: GET /auth/validate - 200 OK - 11ms
+2024-01-15 14:05:01 INFO  payment-service: POST /payments/process - 200 OK - 81ms
+2024-01-15 14:05:04 INFO  user-profile-service: GET /users/profile - 200 OK - 24ms
+2024-01-15 14:10:01 INFO  payment-service: POST /payments/process - 200 OK - 74ms
+2024-01-15 14:10:04 INFO  auth-service: POST /auth/login - 200 OK - 43ms
+2024-01-15 14:15:01 INFO  payment-service: POST /payments/process - 200 OK - 79ms
+2024-01-15 14:20:01 INFO  payment-service: POST /payments/process - 200 OK - 83ms
+2024-01-15 14:25:01 INFO  payment-service: POST /payments/process - 200 OK - 76ms
+2024-01-15 14:28:01 INFO  payment-service: POST /payments/process - 200 OK - 91ms
+2024-01-15 14:29:00 INFO  auth-service: POST /auth/login - 200 OK - 42ms
+2024-01-15 14:29:05 INFO  user-profile-service: GET /users/profile - 200 OK - 28ms
+2024-01-15 14:30:44 INFO  db-migration-runner: Starting migration 0047_payments_index_idx
+2024-01-15 14:30:46 INFO  db-migration-runner: ALTER TABLE payments ADD INDEX idx_user_payment_date (user_id, created_at)
+2024-01-15 14:30:58 INFO  db-migration-runner: Migration 0047_payments_index_idx completed successfully
+2024-01-15 14:31:01 INFO  payment-service: POST /payments/process - 200 OK - 143ms
+2024-01-15 14:31:15 INFO  payment-service: POST /payments/process - 200 OK - 187ms
+2024-01-15 14:31:45 WARN  payment-service: DB query slow - 312ms - query: INSERT INTO payments
+2024-01-15 14:32:01 WARN  payment-service: DB query slow - 445ms - query: INSERT INTO payments
+2024-01-15 14:32:20 INFO  auth-service: POST /auth/login - 200 OK - 44ms
+2024-01-15 14:32:22 INFO  user-profile-service: GET /users/profile - 200 OK - 21ms
+2024-01-15 14:32:30 WARN  payment-service: DB query slow - 891ms - query: SELECT * FROM payments WHERE user_id
+2024-01-15 14:32:55 WARN  payment-service: DB query slow - 1243ms - query: UPDATE payment_status
+2024-01-15 14:33:01 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: INSERT INTO payments
+2024-01-15 14:33:03 INFO  auth-service: POST /auth/login - 200 OK - 43ms
+2024-01-15 14:33:05 INFO  user-profile-service: GET /users/profile - 200 OK - 25ms
+2024-01-15 14:33:07 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: SELECT * FROM payments
+2024-01-15 14:33:09 ERROR payment-service: POST /payments/process - 500 Internal Server Error
+2024-01-15 14:33:11 INFO  auth-service: GET /auth/validate - 200 OK - 11ms
+2024-01-15 14:33:13 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - retry 1/3
+2024-01-15 14:33:15 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - retry 2/3
+2024-01-15 14:33:17 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - retry 3/3 failed
+2024-01-15 14:34:01 INFO  auth-service: POST /auth/login - 200 OK - 44ms
+2024-01-15 14:34:03 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:34:05 INFO  user-profile-service: GET /users/profile - 200 OK - 22ms
+2024-01-15 14:35:01 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:35:03 INFO  auth-service: GET /auth/validate - 200 OK - 13ms
+2024-01-15 14:35:05 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:36:01 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:36:03 INFO  user-profile-service: GET /users/profile - 200 OK - 27ms
+2024-01-15 14:36:05 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:36:07 INFO  auth-service: POST /auth/login - 200 OK - 41ms
+2024-01-15 14:36:09 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:36:51 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432
+2024-01-15 14:37:01 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: INSERT INTO payments
+2024-01-15 14:37:03 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: SELECT * FROM payments WHERE user_id
+2024-01-15 14:37:05 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - query: UPDATE payment_status SET status='pending'
+2024-01-15 14:37:07 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - retry 3/3 failed
+2024-01-15 14:37:09 ERROR payment-service: ConnectionTimeout connecting to db-primary:5432 - circuit breaker OPEN
+
+[RECENT CHANGES]
+2024-01-15 14:30:44 MIGRATION db-primary: 0047_payments_index_idx - ADD INDEX idx_user_payment_date ON payments(user_id, created_at) - affected table: payments (high-traffic, ~12M rows) - status: COMPLETED
+2024-01-13 09:00:00 DEPLOY payment-service v3.1.2 - patch: fix pagination bug in /payments/history - no DB schema changes
+2024-01-12 15:30:00 DEPLOY auth-service v2.8.0 - feature: MFA support added - no DB schema changes
+2024-01-10 11:00:00 DEPLOY user-profile-service v2.3.0 - refactor: caching layer improvements

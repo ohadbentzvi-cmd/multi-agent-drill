@@ -1,0 +1,71 @@
+[LAST 5 LOGS]
+2024-01-15 15:47:31 INFO  checkout-service: POST /checkout/complete - 200 OK - 187ms - order_id=ord_7734
+2024-01-15 15:47:44 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7735
+2024-01-15 15:47:52 INFO  checkout-service: POST /checkout/complete - 200 OK - 203ms - order_id=ord_7736
+2024-01-15 15:48:03 INFO  checkout-service: POST /checkout/complete - 200 OK - 194ms - order_id=ord_7737
+2024-01-15 15:48:17 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7738
+
+[FULL LOG HISTORY]
+2024-01-15 14:00:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 142ms
+2024-01-15 14:00:05 INFO  checkout-service: POST /checkout/complete - 200 OK - 155ms
+2024-01-15 14:00:09 INFO  checkout-service: POST /checkout/complete - 200 OK - 148ms
+2024-01-15 14:05:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 161ms
+2024-01-15 14:05:03 INFO  checkout-service: memory_stats - heap_used=512MB heap_total=1024MB rss=634MB
+2024-01-15 14:10:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 158ms
+2024-01-15 14:10:07 INFO  checkout-service: POST /checkout/complete - 200 OK - 163ms
+2024-01-15 14:10:44 INFO  payment-gateway: POST /charge - 200 OK - 143ms
+2024-01-15 14:15:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 172ms
+2024-01-15 14:15:03 INFO  checkout-service: memory_stats - heap_used=578MB heap_total=1024MB rss=701MB
+2024-01-15 14:20:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 165ms
+2024-01-15 14:20:22 INFO  payment-gateway: POST /charge - 200 OK - 411ms
+2024-01-15 14:25:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 169ms
+2024-01-15 14:25:03 INFO  checkout-service: memory_stats - heap_used=641MB heap_total=1024MB rss=763MB
+2024-01-15 14:30:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 177ms
+2024-01-15 14:30:09 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7691
+2024-01-15 14:30:44 INFO  payment-gateway: POST /charge - 200 OK - 387ms
+2024-01-15 14:35:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 181ms
+2024-01-15 14:35:03 INFO  checkout-service: memory_stats - heap_used=698MB heap_total=1024MB rss=821MB
+2024-01-15 14:35:07 INFO  checkout-service: POST /checkout/complete - 200 OK - 174ms
+2024-01-15 14:40:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 183ms
+2024-01-15 14:40:31 INFO  payment-gateway: POST /charge - 200 OK - 512ms
+2024-01-15 14:45:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 191ms
+2024-01-15 14:45:03 INFO  checkout-service: memory_stats - heap_used=742MB heap_total=1024MB rss=864MB
+2024-01-15 14:45:19 INFO  checkout-service: POST /checkout/complete - 200 OK - 188ms
+2024-01-15 14:50:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 195ms
+2024-01-15 14:50:33 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7704
+2024-01-15 14:50:51 INFO  payment-gateway: POST /charge - 200 OK - 634ms
+2024-01-15 14:55:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 178ms
+2024-01-15 14:55:03 INFO  checkout-service: memory_stats - heap_used=788MB heap_total=1024MB rss=911MB
+2024-01-15 15:00:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 189ms
+2024-01-15 15:00:07 INFO  checkout-service: POST /checkout/complete - 200 OK - 196ms
+2024-01-15 15:00:44 INFO  payment-gateway: POST /charge - 200 OK - 721ms
+2024-01-15 15:05:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 193ms
+2024-01-15 15:05:03 INFO  checkout-service: memory_stats - heap_used=831MB heap_total=1024MB rss=954MB
+2024-01-15 15:10:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 197ms
+2024-01-15 15:10:22 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7718
+2024-01-15 15:10:55 INFO  payment-gateway: POST /charge - 200 OK - 688ms
+2024-01-15 15:15:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 182ms
+2024-01-15 15:15:03 INFO  checkout-service: memory_stats - heap_used=867MB heap_total=1024MB rss=991MB
+2024-01-15 15:20:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 201ms
+2024-01-15 15:20:41 INFO  payment-gateway: POST /charge - 200 OK - 758ms
+2024-01-15 15:25:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 198ms
+2024-01-15 15:25:03 INFO  checkout-service: memory_stats - heap_used=891MB heap_total=1024MB rss=1013MB
+2024-01-15 15:30:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 205ms
+2024-01-15 15:30:17 INFO  payment-gateway: POST /charge - 200 OK - 803ms
+2024-01-15 15:35:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 199ms
+2024-01-15 15:35:03 INFO  checkout-service: memory_stats - heap_used=903MB heap_total=1024MB rss=1024MB
+2024-01-15 15:40:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 203ms
+2024-01-15 15:40:33 INFO  payment-gateway: POST /charge - 200 OK - 791ms
+2024-01-15 15:45:01 INFO  checkout-service: POST /checkout/complete - 200 OK - 195ms
+2024-01-15 15:45:03 INFO  checkout-service: memory_stats - heap_used=918MB heap_total=1024MB rss=1024MB
+2024-01-15 15:47:31 INFO  checkout-service: POST /checkout/complete - 200 OK - 187ms
+2024-01-15 15:47:44 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7735
+2024-01-15 15:47:52 INFO  checkout-service: POST /checkout/complete - 200 OK - 203ms
+2024-01-15 15:48:03 INFO  checkout-service: POST /checkout/complete - 200 OK - 194ms
+2024-01-15 15:48:17 ERROR checkout-service: POST /checkout/complete - 500 Internal Server Error - order_id=ord_7738
+
+[RECENT CHANGES]
+No deployments in the last 5 days.
+No configuration changes in the last 5 days.
+No database migrations in the last 5 days.
+Last deploy: 2024-01-10 09:00:00 DEPLOY checkout-service v4.2.1 - dependency updates, no logic changes

@@ -1,0 +1,81 @@
+[LAST 5 LOGS]
+2024-01-15 14:14:09 ERROR recommendation-engine: Failed to fetch user profile - 503 Service Unavailable from user-profile-service
+2024-01-15 14:14:10 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+2024-01-15 14:14:10 ERROR user-profile-service: Auth token validation failed - 401 Unauthorized - downstream auth-service error
+2024-01-15 14:14:11 ERROR recommendation-engine: GET /recommendations - 500 Internal Server Error - upstream dependency unavailable
+2024-01-15 14:14:11 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+
+[FULL LOG HISTORY]
+2024-01-15 08:00:01 INFO  key-rotation-job: Starting scheduled key rotation check - current key: signing-key-v4 - expires: 2024-01-15 14:14:00
+2024-01-15 08:00:02 INFO  key-rotation-job: Connecting to key management service at kms.internal:8200
+2024-01-15 08:00:04 INFO  auth-service: POST /auth/login - 200 OK - 43ms
+2024-01-15 08:00:06 INFO  user-profile-service: GET /users/profile - 200 OK - 22ms
+2024-01-15 08:00:08 INFO  recommendation-engine: GET /recommendations - 200 OK - 91ms
+2024-01-15 08:14:29 WARN  key-rotation-job: Key management service responded 503 - kms.internal:8200 unavailable
+2024-01-15 08:14:31 WARN  key-rotation-job: Retry 1/3 failed - kms.internal:8200 connection refused
+2024-01-15 08:14:32 WARN  key-rotation-job: Retry 2/3 failed - kms.internal:8200 connection refused
+2024-01-15 08:14:33 WARN  key-rotation-job: key rotation skipped, retrying in 6h - current key signing-key-v4 still valid
+2024-01-15 08:14:34 INFO  key-rotation-job: Next rotation attempt scheduled for 2024-01-15 14:14:33
+2024-01-15 08:15:01 INFO  auth-service: GET /auth/validate - 200 OK - 11ms
+2024-01-15 08:15:03 INFO  user-profile-service: GET /users/profile - 200 OK - 24ms
+2024-01-15 08:20:01 INFO  auth-service: POST /auth/login - 200 OK - 44ms
+2024-01-15 08:20:04 INFO  payment-service: POST /payments/process - 200 OK - 77ms
+2024-01-15 10:00:01 INFO  auth-service: POST /auth/login - 200 OK - 41ms
+2024-01-15 10:00:03 INFO  user-profile-service: GET /users/profile - 200 OK - 21ms
+2024-01-15 10:00:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 88ms
+2024-01-15 10:00:07 INFO  payment-service: POST /payments/process - 200 OK - 79ms
+2024-01-15 12:00:01 INFO  auth-service: POST /auth/login - 200 OK - 42ms
+2024-01-15 12:00:03 INFO  user-profile-service: GET /users/profile - 200 OK - 23ms
+2024-01-15 12:00:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 93ms
+2024-01-15 12:00:07 INFO  payment-service: POST /payments/process - 200 OK - 81ms
+2024-01-15 12:30:01 INFO  auth-service: POST /auth/login - 200 OK - 38ms
+2024-01-15 12:30:03 INFO  user-profile-service: GET /users/profile - 200 OK - 19ms
+2024-01-15 12:30:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 87ms
+2024-01-15 12:30:07 INFO  payment-service: POST /payments/process - 200 OK - 74ms
+2024-01-15 13:00:01 INFO  auth-service: POST /auth/login - 200 OK - 45ms
+2024-01-15 13:00:03 INFO  user-profile-service: GET /users/profile - 200 OK - 25ms
+2024-01-15 13:00:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 95ms
+2024-01-15 13:00:07 INFO  payment-service: POST /payments/process - 200 OK - 82ms
+2024-01-15 13:30:01 INFO  auth-service: POST /auth/login - 200 OK - 43ms
+2024-01-15 13:30:03 INFO  user-profile-service: GET /users/profile - 200 OK - 22ms
+2024-01-15 13:30:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 91ms
+2024-01-15 13:30:07 INFO  payment-service: POST /payments/process - 200 OK - 78ms
+2024-01-15 14:00:01 INFO  auth-service: POST /auth/login - 200 OK - 41ms
+2024-01-15 14:00:03 INFO  user-profile-service: GET /users/profile - 200 OK - 20ms
+2024-01-15 14:00:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 89ms
+2024-01-15 14:00:07 INFO  payment-service: POST /payments/process - 200 OK - 76ms
+2024-01-15 14:10:01 INFO  auth-service: POST /auth/login - 200 OK - 44ms
+2024-01-15 14:10:03 INFO  user-profile-service: GET /users/profile - 200 OK - 24ms
+2024-01-15 14:10:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 90ms
+2024-01-15 14:10:07 INFO  payment-service: POST /payments/process - 200 OK - 80ms
+2024-01-15 14:13:01 INFO  auth-service: POST /auth/login - 200 OK - 43ms
+2024-01-15 14:13:03 INFO  user-profile-service: GET /users/profile - 200 OK - 21ms
+2024-01-15 14:13:05 INFO  recommendation-engine: GET /recommendations - 200 OK - 92ms
+2024-01-15 14:13:07 INFO  payment-service: POST /payments/process - 200 OK - 77ms
+2024-01-15 14:13:58 INFO  auth-service: JWT signing key signing-key-v4 - TTL: 2s - key expiry imminent
+2024-01-15 14:14:00 WARN  auth-service: JWT signing key signing-key-v4 EXPIRED - attempting emergency rotation
+2024-01-15 14:14:01 ERROR auth-service: Emergency rotation failed - kms.internal:8200 unavailable - cannot issue new signing key
+2024-01-15 14:14:03 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+2024-01-15 14:14:03 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+2024-01-15 14:14:04 ERROR auth-service: POST /auth/validate - 401 Unauthorized - JWT signature verification failed
+2024-01-15 14:14:05 ERROR auth-service: POST /auth/validate - 401 Unauthorized - JWT signature verification failed
+2024-01-15 14:14:06 ERROR auth-service: POST /auth/login - 401 Unauthorized - cannot issue token with expired signing key
+2024-01-15 14:14:07 ERROR user-profile-service: Auth token validation failed - 401 Unauthorized from auth-service
+2024-01-15 14:14:07 ERROR user-profile-service: GET /users/profile - 503 Service Unavailable - auth dependency failed
+2024-01-15 14:14:08 ERROR user-profile-service: GET /users/profile - 503 Service Unavailable - auth dependency failed
+2024-01-15 14:14:09 ERROR user-profile-service: PUT /users/profile - 503 Service Unavailable - auth dependency failed
+2024-01-15 14:14:09 ERROR recommendation-engine: Failed to fetch user profile - 503 Service Unavailable from user-profile-service
+2024-01-15 14:14:10 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+2024-01-15 14:14:10 ERROR user-profile-service: Auth token validation failed - 401 Unauthorized - downstream auth-service error
+2024-01-15 14:14:11 ERROR recommendation-engine: GET /recommendations - 500 Internal Server Error - upstream dependency unavailable
+2024-01-15 14:14:11 ERROR auth-service: JWT validation failed - token signature verification failed - key_id=signing-key-v4
+2024-01-15 14:14:12 ERROR recommendation-engine: GET /recommendations - 500 Internal Server Error - upstream dependency unavailable
+2024-01-15 14:14:12 ERROR user-profile-service: GET /users/profile - 503 Service Unavailable - auth dependency failed
+2024-01-15 14:14:13 ERROR auth-service: POST /auth/login - 401 Unauthorized - cannot issue token with expired signing key
+2024-01-15 14:14:13 ERROR user-profile-service: GET /users/profile - 503 Service Unavailable - auth dependency failed
+2024-01-15 14:14:13 ERROR recommendation-engine: GET /recommendations - 500 Internal Server Error - upstream dependency unavailable
+
+[RECENT CHANGES]
+2024-01-14 09:00:00 DEPLOY user-profile-service v2.3.1 - UI improvements, no schema changes, no auth changes
+2024-01-14 14:00:00 DEPLOY recommendation-engine v1.9.0 - new collaborative filtering model, no auth changes
+2024-01-15 06:00:00 SCHEDULED key-rotation-job - cron: 0 6 * * * - status: FAILED at 08:14:33 (see logs) - next retry: 14:14:33 - note: kms.internal outage window 08:00-08:30
