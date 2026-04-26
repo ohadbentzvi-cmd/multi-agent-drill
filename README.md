@@ -6,6 +6,8 @@ A teaching project demonstrating why multi-agent architecture is structurally ne
 
 ```
 multi-agent-drill/
+├── requirements.txt                 ← shared — install once at the root
+├── .env.example                     ← shared — one API key for both projects
 ├── incident-response-agent/         ← complete working solution (instructor reference)
 └── incident-response-agent-starter/ ← student version with stubs to implement
 ```
@@ -29,9 +31,11 @@ A single agent loop cannot pause mid-execution to wait for human approval before
 ## Quick start (students)
 
 ```bash
-cd incident-response-agent-starter
+git clone https://github.com/ohadbentzvi-cmd/multi-agent-drill.git
+cd multi-agent-drill
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # add your OPENAI_API_KEY
+cp .env.example .env        # add your OPENAI_API_KEY to .env
+cd incident-response-agent-starter
 python main.py --scenario 1
 ```

@@ -25,15 +25,21 @@ A single agent cannot interrupt itself mid-execution to wait for human review. L
 
 ## Setup
 
+Run once from the **repo root** (not from this folder):
+
 ```bash
 python -m venv venv
 source venv/bin/activate    # macOS/Linux
 # venv\Scripts\activate     # Windows
 
 pip install -r requirements.txt
+cp .env.example .env        # then add your OPENAI_API_KEY to .env
+```
 
-cp .env.example .env
-# Edit .env and add your OPENAI_API_KEY
+Then come back here to run scenarios:
+
+```bash
+cd incident-response-agent-starter
 ```
 
 ## Running

@@ -8,9 +8,9 @@ import sys
 from pathlib import Path
 from uuid import uuid4
 
-from dotenv import load_dotenv
+from dotenv import load_dotenv, find_dotenv
 
-load_dotenv()
+load_dotenv(find_dotenv())
 
 from graph.builder import build_graph
 
